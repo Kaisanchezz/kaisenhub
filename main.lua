@@ -17,7 +17,7 @@ if env.bankStop then pcall(env.bankStop) end
 if env.hopStop then pcall(env.hopStop) end
 if env.kryptxToggle then pcall(function() env.kryptxToggle:Destroy() end) end
 -- settings (saved to KryptxHub.json when writefile exists)
-local FILE = "KryptxHub.json"
+local FILE = "KaisenHub.json"
 local cfg = {dodge = true, loot = true, acc = .8, esp = true, fly = false, scale = 1, head = false, smart = false}
 pcall(function()
     if isfile and isfile(FILE) then
@@ -146,7 +146,7 @@ end
 local function eff() return cfg.scale * fit() end
 -- hub gui
 local gui = Instance.new("ScreenGui")
-gui.Name = "KryptxHub"
+gui.Name = "KaisenhubV1"
 gui.ResetOnSpawn = false
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 gui.DisplayOrder = 999999
@@ -241,7 +241,7 @@ divider.BorderSizePixel = 0
 divider.Position = UDim2.fromOffset(58, 11)
 divider.Size = UDim2.fromOffset(1, 26)
 divider.Parent = head
-local title = label(head, 'Kryptx<font color="rgb(150,72,255)">Hub</font>', UDim2.fromOffset(70, 9), UDim2.fromOffset(220, 30), 21, TEXT)
+local title = label(head, 'Kaisen<font color="rgb(150,72,255)">Hub</font>', UDim2.fromOffset(70, 9), UDim2.fromOffset(220, 30), 21, TEXT)
 title.Font = Enum.Font.GothamBold
 title.RichText = true
 
@@ -380,7 +380,7 @@ for i, name in ipairs(TABS) do
     pages[name] = page
 end
 
-local foot = label(nav, "👑  Purple Edition", UDim2.fromOffset(10, BODY_H - 24), UDim2.fromOffset(NAVW - 12, 16), 10, A_HI)
+local foot = label(nav, "🤑  Kaisen Edition", UDim2.fromOffset(10, BODY_H - 24), UDim2.fromOffset(NAVW - 12, 16), 10, A_HI)
 foot.Font = Enum.Font.GothamBold
 foot.TextTransparency = .25
 
